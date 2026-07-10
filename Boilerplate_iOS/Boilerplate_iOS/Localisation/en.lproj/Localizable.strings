@@ -1,0 +1,130 @@
+/* 
+  Localizable.strings
+  Boilerplate_iOS
+
+ Created by Rachana's M1 on 08/04/22.
+*/
+
+//MARK: Language
+"lang_english" = "English";
+"lang_german" = "German";
+"lang_french" = "French";
+"lang_italian" = "Italian";
+"lang_spanish" = "Spanish";
+"lang_russian" = "Russian";
+
+//MARK: login Module (loginVC)
+"login_module_email" = "Email";
+"login_module_username" = "Username";
+"login_module_password" = "Password";
+"login_module_signin" = "Sign in";
+"login_module_signup" = "Sign up";
+"login_module_forgot_password" = "Forgot password?";
+
+//MARK: login Module (RegisterVC)
+"login_module_first_name" = "First name";
+"login_module_lastname" = "Last name";
+"login_module_create_account" = "Create account";
+"login_module_confirm_Pass" = "Confirm password" ;
+"login_module_gender" = "Gender";
+"login_module_dob" = "Date of birth";
+"login_module_phone" = "Phone";
+"login_module_title_registration" = "Registration";
+"login_module_country" = "Country";
+"login_module_city" = "City";
+"login_module_zip" = "ZIP";
+"login_module_address" = "Address";
+
+//MARK: login Module (Placeholders)
+"login_place_holder_txt_firstname"= "Enter first name";
+"login_place_holder_txt_lastname" = "Enter last name";
+"login_place_holder_txt_username" = "Enter username";
+"login_place_holder_txt_pass" = "Enter password";
+"login_place_holder_txt_email" = "Enter E-mail";
+"login_place_holder_txt_confirm_pass" = "Enter confirm password";
+"login_place_holder_txt_gender" = "Select gender";
+"login_place_holder_txt_dob" = "Select date of birth";
+"login_place_holder_txt_phone" = "Enter your phone number";
+"login_place_holder_txt_country" = "Select country";
+"login_place_holder_txt_zip" = "Enter zip code";
+"login_place_holder_txt_repeat_pass" = "Enter repeat password";
+"login_place_holder_txt_new_pass" = "Enter new password";
+"login_place_holder_txt_temp_pass" = "Enter temporary password";
+
+//MARK: login Module (Verify OTP VC)
+"login_module_code" = "Code";
+"login_module_verify_account" = "Verify account";
+"login_module_title_Verification" = "Verification";
+"login_module_incorrect_code" = "Incorrect code";
+"login_module_didn't_receive_code" = "Didn’t receive the verification code?";
+
+//MARK: login Module (ChangePasswordVC)
+"login_module_repeat_pass" = "Repeat password";
+"login_module_temp_password" = "Temporary password";
+"login_module_create_new_password" = "Create a new password";
+"login_module_reset_password" = "Reset password";
+"login_module_new_password" = "New password";
+"login_module_didn't_receive_pass" = "Didn’t receive the temporary password?";
+"login_module_save_pass" = "Save Password";
+
+//MARK: login Module (forgotVC)
+"login_module_forgot_pass_title" = "Forgot password";
+"login_module_resend" = "Resend";
+"login_module_resend_code" = "Resend code";
+
+//MARK: login Module (Onboarding steps)
+"step_1_of_5" = "Step 1 of 5";
+"step_2_of_5" = "Step 2 of 5";
+"step_3_of_5" = "Step 3 of 5";
+"step_4_of_5" = "Step 4 of 5";
+"step_5_of_5" = "Step 5 of 5";
+
+//MARK: login Module (Alerts)
+"login_alert_empty_email" = "Please enter your email..!";
+"login_alert_empty_password" = "Please enter your password..!";
+"login_alert_empty_confirm_password" = "Please enter your confirm password..!";
+"login_alert_empty_username" = "Please enter your username..!";
+"login_alert_temp_pass" = "Please enter your temporary password..!";
+"login_alert_repeat_pass" = "Please enter repeat password";
+"login_alert_valid_email" = "Please enter valid email..!";
+"logint_alert_select_profile" = "Please select profile pic..!";
+"login_alert_valid_username" = "Please enter valid username..!";
+"login_alert_valid_pass" = "Your password must contain at least 9 characters long, one capital letter, small letters, one special character and two numbers.";
+"login_alert_temp_pass_contain" = "Your temp password must contain at least 9 characters long, one capital letter and one special character and a number.";
+"login_alert_terms_conditions" = "Please accept the terms and conditions..!";
+
+
+//MARK: Logout & Delete account (alerts)
+"logout_alert_confirmation" = "Are you sure want to logout?";
+"app_alert_delete_account" = "Are you sure want to delete your account?";
+
+//MARK: Application (Common Buttons)
+"app_btn_save" = "Save";
+"app_btn_submit" = "Submit";
+"app_btn_next" = "Next";
+"app_btn_back" = "Back";
+"app_btn_ok" = "Ok";
+"app_btn_yes" = "Yes";
+"app_btn_cancel" = "Cancel";
+"app_btn_no" = "No";
+"app_btn_logout" = "Logout";
+"app_btn_delete" = "Delete";
+"app_btn_continue" = "Continue";
+"app_btn_settings" = "Settings";
+"app_btn_settings" = "Edit profile";
+"app_btn_close" = "Close";
+
+
+//MARK: Application (Common lables)
+"app_lbl_terms_condition" = "Terms & Conditions";
+"app_lbl_privacy_policy" = "Privacy Policy";
+"app_lbl_notification" = "Notifications";
+"app_lbl_about_us" = "About us";
+"app_lbl_Contact_us" = "Contact us";
+"app_lbl_profile" = "Profile";
+
+//MARK: Network (Internet status alert)
+"network_check_connection" = "Please check your internet connection";
+"network_unknown" = "It is unknown whether the network is reachable";
+"network_cellular" = "The network is reachable over the WWAN connection";
+"network_ethernetOrWiFi" = "The network is reachable over the WiFi connection";

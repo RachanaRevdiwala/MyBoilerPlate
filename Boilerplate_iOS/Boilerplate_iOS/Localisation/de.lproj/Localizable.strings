@@ -1,0 +1,121 @@
+//MARK: Language
+"lang_english" = "English";
+"lang_german" = "German";
+"lang_french" = "French";
+"lang_italian" = "Italian";
+"lang_spanish" = "Spanish";
+"lang_russian" = "Russian";
+
+//MARK: login Module (loginVC)
+"login_module_email" = "E-Mail";
+"login_module_username" = "Benutzername";
+"login_module_password" = "Passwort";
+"login_module_signin" = "Eintragen";
+"login_module_signup" = "Registrieren Sie sich";
+"login_module_forgot_password" = "Passwort vergessen?";
+
+//MARK: login Module (RegisterVC)
+"login_module_first_name" = "Vornamen";
+"login_module_lastname" = "Nachname";
+"login_module_create_account" = "Konto erstellen";
+"login_module_confirm_Pass" = "Bestätigen Sie das Passwort" ;
+"login_module_gender" = "Geschlecht";
+"login_module_dob" = "Datum der Geburt";
+"login_module_phone" = "Telefon";
+"login_module_title_registration" = "Anmeldung";
+"login_module_country" = "Land";
+"login_module_city" = "Stadt";
+"login_module_zip" = "ZIP";
+"login_module_address" = "Adresse";
+
+//MARK: login Module (Placeholders)
+"login_place_holder_txt_firstname"= "Vornamen eingeben";
+"login_place_holder_txt_lastname" = "Nachname eingeben";
+"login_place_holder_txt_username" = "Benutzernamen eingeben";
+"login_place_holder_txt_pass" = "Passwort eingeben";
+"login_place_holder_txt_email" = "E-Mail eingeben";
+"login_place_holder_txt_confirm_pass" = "Passwort bestätigen";
+"login_place_holder_txt_gender" = "Geschlecht auswählen";
+"login_place_holder_txt_dob" = "Wählen Sie Ihr Geburtsdatum";
+"login_place_holder_txt_phone" = "Geben Sie Ihre Rufnummer ein";
+"login_place_holder_txt_country" = "Land auswählen";
+"login_place_holder_txt_zip" = "Postleitzahl eingeben";
+"login_place_holder_txt_repeat_pass" = "Passwortwiederholung eingeben";
+"login_place_holder_txt_new_pass" = "Neues Passwort eingeben";
+"login_place_holder_txt_temp_pass" = "Temporäres Passwort eingeben";
+
+//MARK: login Module (Verify OTP VC)
+"login_module_code" = "Code";
+"login_module_verify_account" = "Konto verifizieren";
+"login_module_title_Verification" = "Überprüfung";
+"login_module_incorrect_code" = "Falscher Code code";
+"login_module_didn't_receive_code" = "Sie haben den Verifizierungscode nicht erhalten?";
+
+//MARK: login Module (ChangePasswordVC)
+"login_module_repeat_pass" = "Passwort wiederholen";
+"login_module_temp_password" = "Temporäres Passwort";
+"login_module_create_new_password" = "Ein neues Passwort erstellen";
+"login_module_reset_password" = "Passwort zurücksetzen";
+"login_module_new_password" = "Neues Passwort";
+"login_module_didn't_receive_pass" = "Sie haben das vorläufige Passwort nicht erhalten?";
+"login_module_save_pass" = "Passwort speichern";
+
+//MARK: login Module (forgotVC)
+"login_module_forgot_pass_title" = "Passwort vergessen";
+"login_module_resend" = "Erneut senden";
+"login_module_resend_code" = "Code erneut senden";
+
+//MARK: login Module (Onboarding steps)
+"step_1_of_5" = "Schritt 1 von 5";
+"step_2_of_5" = "Schritt 2 von 5";
+"step_3_of_5" = "Schritt 3 von 5";
+"step_4_of_5" = "Schritt 4 von 5";
+"step_5_of_5" = "Schritt 5 von 5";
+
+//MARK: login Module (Alerts)
+"login_alert_empty_email" = "Bitte geben Sie Ihre E-Mail-Adresse ein..!";
+"login_alert_empty_password" = "Bitte geben Sie Ihr Passwort ein..!";
+"login_alert_empty_confirm_password" = "Bitte geben Sie Ihr Passwort zur Bestätigung ein..!";
+"login_alert_empty_username" = "Bitte geben Sie Ihren Benutzernamen ein..!";
+"login_alert_temp_pass" = "Bitte geben Sie Ihr temporäres Passwort ein..!";
+"login_alert_repeat_pass" = "Bitte wiederholen Sie das Passwort..!";
+"login_alert_valid_email" = "Bitte geben Sie eine gültige E-Mail ein..!";
+"logint_alert_select_profile" = "Bitte wählen Sie ein Profilbild aus..!";
+"login_alert_valid_username" = "Bitte geben Sie einen gültigen Benutzernamen ein..!";
+"login_alert_valid_pass" = "Ihr Passwort muss mindestens 9 Zeichen lang sein, einen Großbuchstaben, Kleinbuchstaben, ein Sonderzeichen und zwei Zahlen enthalten.";
+"login_alert_temp_pass_contain" = "Ihr temporäres Passwort muss mindestens 9 Zeichen lang sein, einen Großbuchstaben und ein Sonderzeichen sowie eine Zahl enthalten.";
+"login_alert_terms_conditions" = "Bitte akzeptieren Sie die Bedingungen und Konditionen..!";
+
+//MARK: Logout & Delete account (alerts)
+"logout_alert_confirmation" = "Sind Sie sicher, dass Sie sich abmelden wollen?";
+"app_alert_delete_account" = "Sind Sie sicher, dass Sie Ihr Konto löschen wollen?";
+
+//MARK: Application (Common Buttons)
+"app_btn_save" = "Speichern";
+"app_btn_submit" = "Einreichen";
+"app_btn_next" = "Weiter";
+"app_btn_back" = "Zurück";
+"app_btn_ok" = "Ok";
+"app_btn_yes" = "Ja";
+"app_btn_cancel" = "Abbrechen";
+"app_btn_no" = "Nein";
+"app_btn_logout" = "Abmeldung";
+"app_btn_delete" = "Löschen";
+"app_btn_continue" = "Weiter";
+"app_btn_settings" = "Einstellungen";
+"app_btn_settings" = "Profil bearbeiten";
+"app_btn_close" = "Schließen";
+
+//MARK: Application (Common lables)
+"app_lbl_terms_condition" = "Bedingungen und Konditionen";
+"app_lbl_privacy_policy" = "Datenschutzbestimmungen";
+"app_lbl_notification" = "Notifikationen";
+"app_lbl_about_us" = "Über uns";
+"app_lbl_Contact_us" = "Kontakt";
+"app_lbl_profile" = "Profil";
+
+//MARK: Network (Internet status alert)
+"network_check_connection" = "Bitte überprüfen Sie Ihre Internetverbindung";
+"network_unknown" = "Es ist unbekannt, ob das Netz erreichbar ist";
+"network_cellular" = "Das Netz ist über die WWAN-Verbindung erreichbar";
+"network_ethernetOrWiFi" = "Das Netzwerk ist über die WiFi-Verbindung erreichbar";
